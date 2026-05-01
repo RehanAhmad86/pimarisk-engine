@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+output/
+
+# Documentation (personal reading - not for GitHub)
+docs/
+
